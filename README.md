@@ -1,4 +1,4 @@
-# @ms-nicky/baileys
+# @mr-nicky-dev/baileys
 
 ## Panduan migrasi bot ke Baileys 7.0.0-rc14
 
@@ -27,7 +27,7 @@ npm install @whiskeysockets/baileys@7.0.0-rc14
 # atau: pnpm add @whiskeysockets/baileys@7.0.0-rc14
 ```
 
-Hapus dependency fork lama dari `package.json` jika sebelumnya memakai `@ms-nicky/baileys`. Jangan mencampur import dari dua package.
+Hapus dependency fork lama dari `package.json` jika sebelumnya memakai `@mr-nicky-dev/baileys`. Jangan mencampur import dari dua package.
 
 ### 3. Aktifkan ESM dan ubah import
 
@@ -127,13 +127,13 @@ Fork of [WhiskeySockets/Baileys](https://github.com/WhiskeySockets/Baileys) (bas
 ## Installation
 
 ```bash
-npm install github:ms-nicky/baileys
+npm install github:mr-nicky-dev/baileys
 ```
 
 Or in `package.json`:
 
 ```json
-"@whiskeysockets/baileys": "github:ms-nicky/baileys"
+"@whiskeysockets/baileys": "github:mr-nicky-dev/baileys"
 ```
 
 ---
